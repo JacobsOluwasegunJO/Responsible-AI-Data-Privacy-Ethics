@@ -1,20 +1,13 @@
-# Responsible AI, Data Privacy & Ethics
+# DeepTech Ready – DS/ML 
 
-## Week 10 – DeepTech Ready Upskilling Program (Data Science / Machine Learning)
-**Date:** 22 January 2026  
-**Program:** DeepTech Ready by Data Science Nigeria
+## Week 10: Responsible AI & Data Privacy
 
----
+### What I Learned
+- Responsible AI focuses on fairness, transparency, safety, accountability, and human oversight.
+- Ethical AI builds trust and ensures compliance with NDPR, GDPR, and CCPA.
+- AI models should not be black boxes; they must be explainable and accountable.
+- Data ethics promotes data minimization, anonymization, and bias mitigation.
+- Poor data governance can damage organizational reputation.
 
-## What I Learned
-
-- Responsible AI emphasizes **fairness, transparency, safety, accountability, and human oversight**.
-- Ethical AI practices help organizations comply with **NDPR, GDPR, and CCPA**, thereby building user trust.
-- AI models should not operate as **black boxes**; they must be **explainable** and have clear accountability.
-- Data ethics promotes **data minimization, anonymization, and bias mitigation** throughout the AI lifecycle.
-- Poor data governance can significantly **damage organizational reputation** and user confidence.
-
----
-
-## Learning Focus
-Responsible AI and Ethical Data Governance in AI Systems
+### Program
+DeepTech Ready Upskilling Program (Data Science / Machine Learning)
